@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "product-1",
+      "description": "Homemade cake",
+      "imageUrl": "/1.jpeg",
+      "imageHint": "homemade cake"
+    },
+    {
+      "id": "product-2",
+      "description": "Artisanal honey",
+      "imageUrl": "/2.jpeg",
+      "imageHint": "artisanal honey"
+    },
+    {
+      "id": "product-3",
+      "description": "Hand-knitted scarf",
+      "imageUrl": "/3.jpeg",
+      "imageHint": "knitted scarf"
+    },
+    {
+      "id": "product-4",
+      "description": "Embroidered dress",
+      "imageUrl": "/4.jpeg",
+      "imageHint": "embroidered dress"
+    },
+    {
+      "id": "product-5",
+      "description": "Oud perfume",
+      "imageUrl": "/5.jpeg",
+      "imageHint": "oud perfume"
+    },
+    {
+      "id": "product-6",
+      "description": "Arabic coffee blend",
+      "imageUrl": "/6.jpeg",
+      "imageHint": "arabic coffee"
+    },
+    {
+      "id": "product-7",
+      "description": "Baklava sweets",
+      "imageUrl": "/7.jpeg",
+      "imageHint": "baklava sweets"
+    },
+    {
+      "id": "product-8",
+      "description": "Handmade pottery",
+      "imageUrl": "/2.jpeg",
+      "imageHint": "handmade pottery"
+    },
+    {
+      "id": "user-1",
+      "description": "User avatar 1",
+      "imageUrl": "/mahmoud.png",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-2",
+      "description": "User avatar 2",
+      "imageUrl": "/1.png",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user-3",
+      "description": "User avatar 3",
+      "imageUrl": "/1.png",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "producer-1",
+      "description": "Producer logo 1",
+      "imageUrl": "/7.jpeg",
+      "imageHint": "kitchen logo"
+    },
+    {
+      "id": "producer-2",
+      "description": "Producer logo 2",
+      "imageUrl": "https://images.unsplash.com/photo-1694878981816-8d3c35611d7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjcmFmdHMlMjBsb2dvfGVufDB8fHx8MTc2MjIxMzc4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crafts logo"
+    }
+  ]
+}
